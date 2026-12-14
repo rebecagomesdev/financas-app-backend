@@ -1,0 +1,31 @@
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependências e arquivos temporários
+node_modules/
+dist/
+.vite/
+
+# Configurações locais
+.DS_Store
+Thumbs.db
+
+# Projeto frontend (possui Git próprio)
+financas-app/
+
+# Configurações bancárias pessoais
+config/bancos.json
